@@ -18,7 +18,7 @@ Taking a course and passing it are two different things. I turn PalSU curriculum
 
 [`Python`](https://www.python.org) [`Docling`](https://github.com/docling-project/docling) [`SWI-Prolog`](https://www.swi-prolog.org) [`PostgreSQL`](https://www.postgresql.org) `RAG`
 
-<h3><a href="https://github.com/PalSU-USG/Binturong"><img align="right" width="48" height="48" src="https://raw.githubusercontent.com/PalSU-USG/Binturong/main/binturong-open-usg/public/favicon.svg" alt=""></a><a href="https://github.com/PalSU-USG/Binturong">Binturong</a><br><sub>Student government portal</sub></h3>
+<h3><a href="https://github.com/PalSU-USG/Binturong"><img align="right" width="48" height="48" src="https://raw.githubusercontent.com/PalSU-USG/Binturong/main/binturong-open-usg/public/brand/usg-emblem.png" alt=""></a><a href="https://github.com/PalSU-USG/Binturong">Binturong</a><br><sub>Student government portal</sub></h3>
 
 I’m rebuilding the PalSU USG website so officers can publish updates, students can find records from past administrations, and the next website manager can take over without tracking me down.
 
