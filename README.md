@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/intro.svg" width="66%" alt="Hawksprey · Palawan, Philippines · Computer Science student, occasional infrastructure firefighter, perpetual overengineer"><img src="https://avatars.githubusercontent.com/u/75325547?v=4" width="33%" alt="My GitHub avatar, Furina in navy and silver"></p>
+<p align="center"><img src="./assets/hawksprey.svg" width="66%" alt="Hawksprey · Palawan, Philippines · Computer Science student, occasional infrastructure firefighter, perpetual overengineer"><img src="https://avatars.githubusercontent.com/u/75325547?v=4" width="33%" alt="My GitHub avatar, Furina in navy and silver"></p>
 
 <p align="center">
   <a href="#featured-projects"><strong>Featured projects</strong></a> &nbsp; ✦ &nbsp;
