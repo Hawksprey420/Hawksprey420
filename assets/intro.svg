@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 48" width="580" height="48" role="img" aria-label="Computer Science student. Occasional infrastructure firefighter. Perpetual overengineer.">
+<style>
+text{font:600 19px monospace;fill:#2364ad;text-anchor:middle}
+@media(prefers-color-scheme:dark){text{fill:#92caff}}
+g{overflow:hidden;clip-path:inset(0 100% 0 0);animation:reveal 12s infinite}
+@keyframes reveal{0%,33.33%,100%{clip-path:inset(0 100% 0 0)}18%,30%{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){g{animation:none}g:first-of-type{clip-path:none}}
+</style>
+<g style="animation-delay:0s;animation-timing-function:steps(50,end)"><text x="290" y="31">Computer Science student.</text></g>
+<g style="animation-delay:4s;animation-timing-function:steps(50,end)"><text x="290" y="31">Occasional infrastructure firefighter.</text></g>
+<g style="animation-delay:8s;animation-timing-function:steps(50,end)"><text x="290" y="31">Perpetual overengineer.</text></g>
+</svg>

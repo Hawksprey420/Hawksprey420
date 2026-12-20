@@ -1,79 +1,68 @@
-# Hi, I'm Hawksprey 👋
+<p align="center">
+  <img src="./assets/furina.png" width="100%" alt="Hawksprey · Furina greeting you from a moonlit bay where Fontaine meets Palawan">
+</p>
 
-> Computer Science student. Systems builder. Occasional infrastructure
-> firefighter. Perpetual overengineer.
+<p align="center">
+  <img src="./assets/intro.svg" width="580" alt="Computer Science student. Occasional infrastructure firefighter. Perpetual overengineer.">
+</p>
 
-I'm a Computer Science student at **Palawan State University** interested in
-the intersection of software, infrastructure, organizations, and the systems
-that make them work.
+<p align="center">
+  <a href="#featured-projects"><strong>Featured projects</strong></a> &nbsp; ✦ &nbsp;
+  <a href="#tech-stack"><strong>Tech stack</strong></a> &nbsp; ✦ &nbsp;
+  <a href="https://github.com/Hawksprey420?tab=repositories"><strong>All repositories</strong></a>
+</p>
 
-I like building things that are slightly more complicated than they probably
-needed to be — and then figuring out why they broke.
+## Hey, I'm Hawksprey 👋
 
-### 🛠️ What I'm Working With
+I'm a fourth-year **Computer Science student at Palawan State University** and the **Website Manager for our University Student Government**.
 
-- 💻 **Software Engineering** — TypeScript, Python, React, Next.js, Django
-- ⚙️ **Backend & Systems** — FastAPI, PostgreSQL, Supabase, APIs, authentication
-- ☁️ **Infrastructure** — Vercel, Linux, networking, deployment, sysadmin
-- 🧠 **AI / Research** — RAG, LLMs, NLP, document processing, vector databases
-- 🎨 **Design** — Figma, Adobe Creative Cloud, UI/UX
-- 🔐 **Security & Reliability** — system architecture, access control, auditing,
-  deployment and operational failure modes
+I have a habit of asking *“Paano ’pag graduate na tayo?”* halfway through a project. Suddenly, a website redesign turns into a conversation about who owns the domain, who can publish records, and how the next batch of officers gets the keys.
 
-### 🔬 Current Projects
+That probably explains why I like political science as much as I like writing software.
 
-**Bintanong**
-> An AI-assisted institutional document intelligence system using RAG, NLP,
-> LLMs, and semantic retrieval.
+## Featured projects
 
-**Project Catalina**
-> A digital organization payment and management platform exploring QR Ph,
-> payment gateways, institutional workflows, and financial-system integration.
+### [Bintanong](https://github.com/bintanong420/Bintanong) · Undergraduate thesis
 
-**ACS Systems**
-> Maintaining and rebuilding organizational infrastructure because apparently
-> "it works on my machine" is not an acceptable production strategy.
+> *“Natake ko na ’yung CC5/L. Pwede na ba akong mag-Information Assurance and Security?”*
 
-### 🧭 Interests Beyond Code
+Did you **take** it, or did you **pass** it? That distinction is part of my work on our academic guide. I turn curriculum documents into structured data and Prolog rules so we can check prerequisites and flag missing information.
 
-I'm interested in:
+`Python` `Docling` `SWI-Prolog` `PostgreSQL` `RAG`
 
-- Political science & governance
-- History and institutional development
-- Systems administration & DevOps
-- Computer science research
-- Networks, infrastructure & cybersecurity
-- Human–computer interaction
-- Languages & computational linguistics
-- Science, technology, and the occasional existential crisis
-- Music
+### [Binturong](https://github.com/PalSU-USG/Binturong) · Student government portal
 
-### 🧩 How I Think
+I'm rebuilding the PalSU USG website so officers can publish updates and students can find records from previous administrations. My favorite requirement is that the next website manager should be able to take over without tracking me down.
 
-I tend to approach problems as **systems problems**.
+`Next.js` `TypeScript` `Payload CMS` `Supabase` `Vercel`
 
-A bug is rarely just a bug.
-A workflow is rarely just a workflow.
-And an organization with bad architecture will eventually behave like
-bad software.
+### [Project Catalina](https://github.com/Hawksprey420/Project-Catalina) · Proposed collections pilot
 
-I care about:
-**structure → failure modes → incentives → implementation → maintainability.**
+I'm exploring how student organizations could accept cash and QR Ph payments, reconcile their own collections, and choose which reports to submit to student government.
 
-### 📌 Currently Learning
+`QR Ph` `Reconciliation` `Access control`
 
-- Distributed systems & backend architecture
-- Better software engineering practices
-- Research methodology
-- Systems design
-- More mathematics than I probably should have forgotten
+## Tech stack
 
-### 🤝 Find Me
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Web &amp; APIs</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,py,fastapi,django&amp;perline=3" alt="TypeScript, React, Next.js, Python, FastAPI, Django">
+    </td>
+    <td width="50%" valign="top">
+      <strong>Data &amp; infrastructure</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,supabase,linux,vercel,git,powershell&amp;perline=3" alt="PostgreSQL, Supabase, Linux, Vercel, Git, PowerShell">
+    </td>
+  </tr>
+</table>
 
-If you're interested in **software, systems, research, infrastructure,
-governance, or building unnecessarily ambitious things**, we'll probably
-have something to talk about.
+I also work in **Figma** and **Adobe Creative Cloud**. Lately I've been testing how well academic search handles questions in English, Filipino, and the Taglish we actually use on campus.
 
 ---
 
-*"The system is only as good as its failure modes."*
+<p align="center">
+  <strong>Off the clock</strong><br>
+  History, music, Genshin Impact, and occasionally fixing the network.<br>
+  <sub>Yes, one of my SSDs is named Furina.</sub>
+</p>
