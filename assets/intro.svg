@@ -1,12 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 48" width="580" height="48" role="img" aria-label="Computer Science student. Occasional infrastructure firefighter. Perpetual overengineer.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="Hawksprey · Palawan, Philippines">
+<defs>
+  <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#0b142d"/><stop offset=".65" stop-color="#172749"/><stop offset="1" stop-color="#354872"/></linearGradient>
+  <linearGradient id="ice" x2=".9" y2=".4"><stop stop-color="#b8dbff"/><stop offset=".5" stop-color="#fafaff"/><stop offset="1" stop-color="#c6cff9"/></linearGradient>
+  <path id="star" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="#cae7ff"/>
+</defs>
 <style>
-text{font:600 19px monospace;fill:#2364ad;text-anchor:middle}
-@media(prefers-color-scheme:dark){text{fill:#92caff}}
-g{overflow:hidden;clip-path:inset(0 100% 0 0);animation:reveal 12s infinite}
-@keyframes reveal{0%,33.33%,100%{clip-path:inset(0 100% 0 0)}18%,30%{clip-path:inset(0 0 0 0)}}
-@media(prefers-reduced-motion:reduce){g{animation:none}g:first-of-type{clip-path:none}}
+.line{font:23px monospace;fill:#d4e6ff;text-anchor:middle;clip-path:inset(0 100% 0 0);animation:write 12s steps(52,end) infinite}
+@keyframes write{0%,33.33%,100%{clip-path:inset(0 100% 0 0)}17%,30%{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){.line{animation:none}#first{clip-path:none}}
 </style>
-<g style="animation-delay:0s;animation-timing-function:steps(50,end)"><text x="290" y="31">Computer Science student.</text></g>
-<g style="animation-delay:4s;animation-timing-function:steps(50,end)"><text x="290" y="31">Occasional infrastructure firefighter.</text></g>
-<g style="animation-delay:8s;animation-timing-function:steps(50,end)"><text x="290" y="31">Perpetual overengineer.</text></g>
+<path fill="url(#sky)" d="M0 0h720v360H0z"/>
+<g fill="none" stroke="#abd9ff" stroke-width="1" opacity=".38">
+<path d="M-30 190Q95-8 410-24M-30 227Q80-15 480-20M333 390Q645 364 763 134M392 391Q678 340 741 182"/>
+<path d="M110 231H342M378 231H610"/>
+</g>
+<use href="#star" x="360" y="231"/><use href="#star" x="86" y="76"/><use href="#star" x="638" y="285"/>
+<text x="362" y="86" fill="#b6d9ff" font-family="sans-serif" font-size="17" letter-spacing="5" text-anchor="middle">PALAWAN · PHILIPPINES</text>
+<text x="360" y="192" font-family="Georgia,serif" font-size="105" letter-spacing="-3" text-anchor="middle" fill="url(#ice)">Hawksprey</text>
+<text class="line" id="first" x="360" y="284">Computer Science student.</text>
+<text class="line" style="animation-delay:4s" x="360" y="284">Occasional infrastructure firefighter.</text>
+<text class="line" style="animation-delay:8s" x="360" y="284">Perpetual overengineer.</text>
 </svg>
