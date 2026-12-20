@@ -1,4 +1,7 @@
-<h1 align="center">Hawksprey</h1>
+<p align="center">
+  <a href="https://x.com/izumii07_"><img src="https://pbs.twimg.com/media/HUcFXLxaoAAhhSR.jpg" width="100%" alt="Furina holding a bouquet of blue flowers in Fontaine, illustrated by @izumii07_"></a><br>
+  <sub>Furina ✦ Artwork by <a href="https://x.com/izumii07_">@izumii07_</a></sub>
+</p>
 
 <p align="center">
   <img src="./assets/intro.svg" width="580" alt="Computer Science student. Occasional infrastructure firefighter. Perpetual overengineer.">
