@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/furina.png" width="100%" alt="Hawksprey · Furina greeting you from a moonlit bay where Fontaine meets Palawan">
-</p>
+<h1 align="center">Hawksprey</h1>
 
 <p align="center">
   <img src="./assets/intro.svg" width="580" alt="Computer Science student. Occasional infrastructure firefighter. Perpetual overengineer.">
