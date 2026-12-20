@@ -3,7 +3,8 @@
 <p align="center">
   <a href="#featured-projects"><strong>Featured projects</strong></a> &nbsp; ✦ &nbsp;
   <a href="#tech-stack"><strong>Tech stack</strong></a> &nbsp; ✦ &nbsp;
-  <a href="https://github.com/Hawksprey420?tab=repositories"><strong>All repositories</strong></a>
+  <a href="https://github.com/Hawksprey420?tab=repositories"><strong>All repositories</strong></a><br>
+  <sub>Furina by <a href="https://x.com/nyan_kyosiro">@nyan_kyosiro</a></sub>
 </p>
 
 ## About me
