@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hawksprey.svg" width="66%" alt="Hawksprey · Palawan, Philippines · Computer Science student, occasional infrastructure firefighter, perpetual overengineer"><img src="https://avatars.githubusercontent.com/u/75325547?v=4" width="33%" alt="My GitHub avatar, Furina in navy and silver"></p>
+<p align="center"><img src="./assets/hawksprey.svg" width="65%" alt="Hawksprey · Palawan, Philippines · Computer Science student, occasional infrastructure firefighter, perpetual overengineer"><a href="https://www.zerochan.net/3981034"><img src="https://s1.zerochan.net/Furina.600.3981034.jpg" width="33.72%" alt="Furina pointing to her blue eyes with mismatched gloves, by @nyan_kyosiro"></a></p>
 
 <p align="center">
   <a href="#featured-projects"><strong>Featured projects</strong></a> &nbsp; ✦ &nbsp;
