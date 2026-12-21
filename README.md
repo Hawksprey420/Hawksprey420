@@ -30,7 +30,13 @@ I’m rebuilding the PalSU USG website so officers can publish updates, students
 
 I’m designing Catalina to connect orders, inventory, and payments across officer terms. Each org would manage its own activities, attendance, assets, and digital services. Student governments would see only the reports and supporting records submitted to them.
 
-`Cash` `QR Ph` `Card payments` `Reconciliation`
+**Checkout & payments** · Proposed, subject to merchant approval
+
+- **At the booth** — [Loyverse POS](https://loyverse.com/) or Catalina web checkout, with cash, merchant QR, and card payments.
+- **[QR Ph](https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/FAQs-QR-Ph-Rebranding.pdf)** — [PayMongo](https://www.paymongo.com/products/accept-payments/qr-ph) as the primary provider and [GCash for Business](https://gcash.com/business) as backup.
+- **Cards** — GCash for Business initially, with [Maya Business](https://www.maya.ph/business/terminal) and [ADAPTIS](https://ph.nttdatapay.com/en/payment-services/adaptis-in-store) under consideration.
+
+I’m also looking at how merchant payments move through [InstaPay](https://www.bsp.gov.ph/PaymentAndSettlement/FAQ_Instapay.pdf) and how officers can match each payment to a provider settlement.
 
 ## Tech stack
 
